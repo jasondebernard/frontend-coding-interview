@@ -37,7 +37,10 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ********************************************************************************************
 
+Requirements: 
+
 Setting up jest: https://nextjs.org/docs/app/guides/testing/jest
+Node: nvm install node
 
 ********************************************************************************************
 
@@ -55,3 +58,5 @@ What I would do in a production environment:
 10. Move all local variables/keys to environment file
 11. Setup better state base management for the longterm. Like redux or ngrx.
 12. More use of callbacks and consideration for reusability.
+13. Logout option and redirect when going to login while signed in (currently going to login again logs you out)
+14. Types set up seperately as interfaces in their own file (one example being the Photo type I included)
